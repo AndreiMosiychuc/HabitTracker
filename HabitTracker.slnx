@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HabitTracker.Domain/HabitTracker.Domain.csproj" />
+    <Project Path="src/HabitTracker.Application/HabitTracker.Application.csproj" />
+    <Project Path="src/HabitTracker.Infrastructure/HabitTracker.Infrastructure.csproj" />
+    <Project Path="src/HabitTracker.Presentation/HabitTracker.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HabitTracker.Tests/HabitTracker.Tests.csproj" />
+  </Folder>
+</Solution>

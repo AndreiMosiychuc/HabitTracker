@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Рівень Domain: сутності, розклади, інтерфейси сховищ, винятки. Жодних посилань на інші проєкти. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>HabitTracker.Domain</RootNamespace>
+  </PropertyGroup>
+
+</Project>

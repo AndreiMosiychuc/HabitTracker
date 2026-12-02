@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Рівень Presentation: Windows Forms. Infrastructure підключено лише для кореня композиції (Program.cs). -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>HabitTracker.Presentation</RootNamespace>
+    <AssemblyName>HabitTracker</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HabitTracker.Domain\HabitTracker.Domain.csproj" />
+    <ProjectReference Include="..\HabitTracker.Application\HabitTracker.Application.csproj" />
+    <ProjectReference Include="..\HabitTracker.Infrastructure\HabitTracker.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
